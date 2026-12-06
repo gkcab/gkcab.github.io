@@ -26,14 +26,55 @@ Made by Gunner Cabreira
             </ul>
         </nav>
     </header>
-    <main>
-        <h2>Past Scores</h2>
-        <p>High Score</p>
-        <p>Score History</p>
+    <main class="white-box container">
+        <h2 class="welcome">Past Scores</h2>
+        <table class="table table-striped">
+
+            <thead>
+               <tr>
+                    <th>Statistic</th>
+                    <th>Value</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>Last Score</td>
+                    <td id="lastScore">0</td>
+                </tr>
+
+                <tr>
+                    <td>Last Time</td>
+                    <td id="lastTime">0 sec</td>
+                </tr>
+
+                <tr>
+                    <td>Best Time</td>
+                    <td id="bestTime">0 sec</td>
+                </tr>
+
+            </tbody>
+
+        </table>
     </main>
     <footer>
         <p>&copy; 2026 Gunner Cabreira | <a href="mailto:gunnerc@hawaii.edu">Contact Me</a></p>
     </footer>
+    <script src="js/script.js"></script>
+    <script>
+        document.getElementById("lastScore")
+            .textContent =
+            localStorage.getItem("lastScore") || "0";
+        document.getElementById("lastTime")
+            .textContent =
+            (localStorage.getItem("lastTime") || "0")
+            + " sec";
+        document.getElementById("bestTime")
+            .textContent =
+            (localStorage.getItem("bestTime") || "0")
+            + " sec";
+    </script>
 </body>
 
 </html>

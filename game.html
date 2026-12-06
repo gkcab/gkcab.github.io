@@ -26,42 +26,42 @@ Made by Gunner Cabreira
             </ul>
         </nav>
     </header>
-    <main>
-        <h2>Memory Game</h2>
-        <p>Timer</p>
-        <p>Score</p>
-        <p>Start/Restart</p>
-        <p>Sound will play when you flip a card</p>
-        <audio controls>
+    <main class="white-box container">
+        <h2 class="welcome">Memory Game</h2>
+        <p>Timer: <span id="timer">0</span></p>
+
+        <p>Score: <span id="score">0</span></p>
+
+        <button id="startBtn" class="btn btn-danger">
+            Start Game
+        </button>
+
+        <button id="resetBtn" class="btn btn-dark">
+            Reset Game
+        </button>
+
+        <audio id="flipSound">
             <source src="sounds/one-card-is-taken-from-the-deck.mp3" type="audio/mpeg">
         </audio>
     </main>
-
     <div class="game-container">
-        <div class="card">
-            <img class="card img" src="images/question_mark.png" alt="Card Back">
-        </div>
-        <div class="card">
-            <img class="card img" src="images/question_mark.png" alt="Card Back">
-        </div>
-        <div class="card">
-            <img class="card img" src="images/question_mark.png" alt="Card Back">
-        </div>
-        <div class="card">
-            <img class="card img" src="images/question_mark.png" alt="Card Back">
-        </div>
-        <div class="card">
-            <img class="card img" src="images/question_mark.png" alt="Card Back">
-        </div>
-        <div class="card">
-            <img class="card img" src="images/question_mark.png" alt="Card Back">
-        </div>
+
+        <div class="memory-card" data-image="images/card1.png">?</div>
+        <div class="memory-card" data-image="images/card1.png">?</div>
+
+        <div class="memory-card" data-image="images/card2.png">?</div>
+        <div class="memory-card" data-image="images/card2.png">?</div>
+
+        <div class="memory-card" data-image="images/card3.png">?</div>
+        <div class="memory-card" data-image="images/card3.png">?</div>
+
     </div>
 
 
     <footer>
         <p>&copy; 2026 Gunner Cabreira | <a href="mailto:gunnerc@hawaii.edu">Contact Me</a></p>
     </footer>
+    <script src="js/script.js"></script>
 </body>
 
 </html>
